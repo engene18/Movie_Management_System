@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Дюна 2",
+        "genre": "Фантастика",
+        "duration": 166,
+        "rating": 8.5,
+        "description": "Эпическое продолжение"
+    },
+    {
+        "id": 2,
+        "title": "Оппенгеймер",
+        "genre": "Драма",
+        "duration": 180,
+        "rating": 8.8,
+        "description": "История создания бомбы"
+    },
+    {
+        "id": 3,
+        "title": "Барби",
+        "genre": "Комедия",
+        "duration": 114,
+        "rating": 7.2,
+        "description": "Мир Барби"
+    }
+]
